@@ -1,0 +1,207 @@
+
+/* LOGIN PAGE */
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 520px;
+  padding: 30px 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.06);
+}
+
+.login-card .ant-card-body {
+  padding: 40px;
+}
+
+/* LOGIN HEADING */
+
+.login-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.login-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #ae8748;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.login-heading h2 {
+  margin-bottom: 12px;
+  color: #181a1d;
+  font-size: 27px;
+}
+
+.login-heading p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* LOGIN FORM */
+
+.login-card .ant-form-item-label label {
+  color: #30343a;
+  font-weight: 600;
+}
+
+.login-card .ant-input-affix-wrapper {
+  height: 46px;
+  border-radius: 8px;
+}
+
+.login-submit.ant-btn {
+  height: 46px;
+  margin-top: 12px;
+  border-color: #d4b57b;
+  border-radius: 8px;
+  background: #d4b57b;
+  color: #151719;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.login-submit.ant-btn:hover {
+  border-color: #ebca91 !important;
+  background: #ebca91 !important;
+  color: #151719 !important;
+}
+
+.login-error {
+  margin-bottom: 22px;
+}
+
+/* LOGIN BOTTOM */
+
+.login-bottom {
+  padding-top: 18px;
+  border-top: 1px solid #e8ebef;
+  text-align: center;
+}
+
+.login-bottom p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.login-bottom a {
+  color: #ac7f35;
+  font-weight: 600;
+}
+
+.login-bottom a:hover {
+  color: #d4b57b;
+}
+
+/* FORGOT PASSWORD */
+
+.login-forgot-password {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -8px;
+  margin-bottom: 18px;
+}
+
+.login-forgot-password .ant-btn-link {
+  padding: 0;
+  color: #a47b3d;
+  font-size: 13px;
+}
+
+.login-forgot-password .ant-btn-link:hover {
+  color: #d4b57b !important;
+}
+
+/* PASSWORD RESET MODAL */
+
+.login-reset-modal .ant-modal-content {
+  padding: 28px;
+  border-radius: 14px;
+}
+
+.login-reset-modal .ant-modal-title {
+  color: #181a1d;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.login-reset-description {
+  margin: 18px 0 25px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.login-reset-modal .ant-form-item-label label {
+  color: #30343a;
+  font-weight: 600;
+}
+
+.login-reset-modal .ant-input {
+  border-radius: 8px;
+}
+
+.login-reset-alert {
+  margin-bottom: 20px;
+}
+
+.login-reset-alert .ant-alert-description {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.login-reset-submit.ant-btn {
+  height: 46px;
+  margin-top: 16px;
+  border-color: #d4b57b;
+  border-radius: 9px;
+  background: #d4b57b;
+  color: #151719;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.login-reset-submit.ant-btn:hover {
+  border-color: #e8c68a !important;
+  background: #e8c68a !important;
+  color: #151719 !important;
+}
+
+/* RESET SUCCESS */
+
+.login-reset-success {
+  padding-top: 20px;
+}
+
+.login-reset-success .ant-alert {
+  margin-bottom: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+  .login-page {
+    min-height: auto;
+    padding: 20px 0;
+  }
+
+  .login-card .ant-card-body {
+    padding: 28px 20px;
+  }
+
+  .login-heading h2 {
+    font-size: 23px;
+  }
+}

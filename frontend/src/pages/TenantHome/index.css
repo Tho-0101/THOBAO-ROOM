@@ -1,0 +1,189 @@
+
+/* TENANT HOME */
+
+.tenant-home-page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tenant-home-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.tenant-home-heading h2 {
+  margin-bottom: 8px;
+  color: #181a1d;
+}
+
+.tenant-home-heading p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* TENANT PROFILE */
+
+.tenant-profile-card {
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+.tenant-profile-content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.tenant-avatar {
+  flex-shrink: 0;
+  background: #d4b57b;
+  color: #151719;
+}
+
+.tenant-profile-info h3 {
+  margin: 0 0 12px;
+  font-size: 21px;
+}
+
+.tenant-profile-info p {
+  margin: 0 0 7px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.tenant-role {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #f5eddf;
+  color: #89652b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tenant-profile-account-link {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 7px 11px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: #f5ecdc;
+  color: #a47837;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.tenant-profile-account-link:hover {
+  border-color: #d4b57b;
+  background: #ede0c7;
+  color: #865d24;
+}
+
+
+/* TENANT FEATURES */
+
+.tenant-feature-heading {
+  margin: 40px 0 22px;
+}
+
+.tenant-feature-heading h3 {
+  margin-bottom: 8px;
+}
+
+.tenant-feature-card {
+  height: 100%;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.tenant-feature-card .ant-card-body {
+  padding: 26px;
+}
+
+.tenant-feature-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #f5eddf;
+  color: #ac8548;
+  font-size: 24px;
+}
+
+.tenant-feature-card h3 {
+  margin: 0 0 12px;
+  color: #202124;
+  font-size: 18px;
+}
+
+.tenant-feature-card p {
+  min-height: 44px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tenant-coming-soon {
+  color: #9a783e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* TENANT NOTICE */
+
+.tenant-home-notice {
+  margin-top: 30px;
+}
+
+.tenant-home-bottom {
+  margin-top: 25px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+  .tenant-home-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tenant-profile-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tenant-feature-card .ant-card-body {
+    padding: 20px;
+  }
+
+  .tenant-feature-heading {
+    margin-top: 30px;
+  }
+}
+
+/* TENANT FEATURE LINK */
+
+.tenant-feature-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #ac8548;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tenant-feature-link:hover {
+  color: #d4b57b;
+}

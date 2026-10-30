@@ -1,0 +1,406 @@
+
+/* HOME HERO */
+
+.hero-section {
+  min-height: 420px;
+  padding: 65px 55px;
+  border-radius: 18px;
+  background: linear-gradient(125deg, #0c376c, #1265a8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.hero-content {
+  max-width: 630px;
+}
+
+.hero-label {
+  color: #b9d9ff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.hero-title.ant-typography {
+  color: #ffffff;
+  font-size: 43px;
+  line-height: 1.25;
+  margin: 20px 0;
+}
+
+.hero-title span {
+  color: #9bceff;
+}
+
+.hero-description.ant-typography {
+  color: #e0ecfc;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.hero-stats {
+  min-width: 210px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.hero-stats strong {
+  color: #ffffff;
+  font-size: 32px;
+}
+
+.hero-stats span {
+  color: #e0ecfc;
+  font-size: 14px;
+}
+
+/* HOME SECTIONS */
+
+.intro-section,
+.room-types-section {
+  padding-top: 65px;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 30px;
+}
+
+.section-heading p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.intro-card,
+.type-card {
+  height: 100%;
+  border-radius: 12px;
+  border: 1px solid #e8eef5;
+}
+
+.intro-card p,
+.type-card p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.floor-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  color: #0958d9;
+  background: #eaf3ff;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.type-area {
+  font-weight: 600;
+}
+
+.type-card .ant-btn {
+  margin-top: 12px;
+}
+
+/* HOME CALL TO ACTION */
+
+.home-cta {
+  margin-top: 65px;
+  padding: 45px 24px;
+  text-align: center;
+  background: #eaf3ff;
+  border-radius: 16px;
+}
+
+.home-cta p {
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+/* REQUEST LOOKUP LINK */
+
+.home-lookup-link {
+  display: inline-block;
+  margin-left: 12px;
+}
+
+
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 35px 24px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-title.ant-typography {
+    font-size: 30px;
+  }
+
+  .hero-stats {
+    min-width: 0;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px 12px;
+  }
+
+  .hero-stats strong {
+    font-size: 25px;
+  }
+
+  .intro-section,
+  .room-types-section {
+    padding-top: 40px;
+  }
+}
+@media (max-width: 576px) {
+  .home-lookup-link {
+    margin: 12px 0 0;
+  }
+}
+
+/* HERO DARK PREMIUM */
+
+.hero-section {
+  position: relative;
+  min-height: 440px;
+  padding: 42px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,
+    #111315 0%,
+    #1c2024 60%,
+    #292927 100%
+  );
+  border: 1px solid #33383d;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+  max-width: 630px;
+}
+
+.hero-label {
+  color: #d4b57b;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.hero-title.ant-typography {
+  color: #ffffff;
+  font-size: 43px;
+  line-height: 1.3;
+}
+
+.hero-title span {
+  color: #d4b57b;
+}
+
+.hero-description.ant-typography {
+  color: #c7cbd0;
+  line-height: 1.8;
+}
+
+/* HERO ADDRESS */
+
+.hero-address {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  color: #e3d3b4;
+  font-size: 14px;
+}
+
+.hero-address-icon {
+  color: #d4b57b;
+  font-size: 25px;
+}
+
+.hero-content .ant-btn-primary {
+  height: 46px;
+  padding: 0 25px;
+  border-color: #d4b57b;
+  background: #d4b57b;
+  color: #171717;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.hero-content .ant-btn-primary:hover {
+  background: #ebca91 !important;
+  border-color: #ebca91 !important;
+  color: #171717 !important;
+}
+
+/* HERO BUILDING IMAGE */
+
+.hero-visual {
+  position: relative;
+  flex: 0 0 38%;
+  height: 355px;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(212, 181, 123, 0.35);
+  background: #272727;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.25);
+}
+
+.hero-building-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.hero-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent 40%,
+    rgba(0, 0, 0, 0.82) 100%
+  );
+}
+
+/* HERO STATISTICS */
+
+.hero-section .hero-stats {
+  position: absolute;
+  z-index: 1;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  min-width: 0;
+  padding: 15px 12px;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(15, 17, 20, 0.7);
+  backdrop-filter: blur(8px);
+  border-radius: 10px;
+}
+
+.hero-section .hero-stats div {
+  align-items: center;
+  text-align: center;
+}
+
+.hero-section .hero-stats strong {
+  color: #f0d39e;
+  font-size: 26px;
+}
+
+.hero-section .hero-stats span {
+  color: #e5e5e5;
+  font-size: 12px;
+}
+
+/* HERO RESPONSIVE */
+
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 30px 25px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-visual {
+    flex: none;
+    width: 100%;
+    height: 300px;
+  }
+
+  .hero-title.ant-typography {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding: 28px 18px;
+  }
+
+  .hero-title.ant-typography {
+    font-size: 29px;
+  }
+
+  .hero-visual {
+    height: 260px;
+  }
+
+  .hero-address {
+    align-items: flex-start;
+    font-size: 13px;
+  }
+}
+
+/* HOME PREMIUM ACCENTS */
+
+.home-page .floor-label {
+  color: #86632e;
+  background: #f5eddf;
+}
+
+.home-page .type-card,
+.home-page .intro-card {
+  border-color: #e8e1d6;
+}
+
+.home-page .type-card .ant-btn {
+  border-color: #b89964;
+  color: #86632e;
+}
+
+.home-page .type-card .ant-btn:hover {
+  border-color: #d4b57b !important;
+  color: #b89964 !important;
+}
+
+.home-page .home-cta {
+  background: #f1ebe1;
+}
+
+/* HERO FULL SCREEN */
+
+/* .home-page .hero-section {
+  width: 100%;
+  min-height: calc(100dvh - 76px);
+  margin: 0;
+  border-radius: 0;
+} */

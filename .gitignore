@@ -1,0 +1,25 @@
+
+# FRONTEND
+**/node_modules/
+**/dist/
+
+# ENVIRONMENT
+**/.env
+**/.env.*
+!**/.env.example
+
+# MYSQL CONFIG
+backend/config/database.php
+
+# UPLOADED IMAGES
+backend/uploads/
+
+# DATABASE EXPORT
+*.sql
+
+# LOGS
+*.log
+
+# SYSTEM
+.DS_Store
+Thumbs.db

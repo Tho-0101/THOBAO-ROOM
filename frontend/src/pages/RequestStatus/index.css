@@ -1,0 +1,92 @@
+
+/* REQUEST STATUS */
+
+.request-status-page {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.request-status-card {
+  border-radius: 12px;
+}
+
+.request-status-card .ant-card-body {
+  padding: 32px;
+}
+
+.request-status-card h2 {
+  margin-bottom: 12px;
+}
+
+/* SEARCH FORM */
+
+.request-lookup-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.request-lookup-form .ant-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.request-lookup-form .ant-btn {
+  min-width: 120px;
+}
+
+/* SEARCH RESULT */
+
+.request-status-result {
+  margin-top: 30px;
+  padding: 24px;
+  background: #f5f7fb;
+  border-radius: 10px;
+}
+
+.request-status-result h4 {
+  margin-bottom: 20px;
+}
+
+.request-status-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.request-status-row span {
+  color: #64748b;
+}
+
+.request-status-row strong {
+  color: #243047;
+}
+
+.request-status-alert {
+  margin-top: 20px;
+}
+
+.request-status-note {
+  margin-top: 24px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+  .request-status-card .ant-card-body {
+    padding: 20px 16px;
+  }
+
+  .request-lookup-form {
+    flex-direction: column;
+  }
+
+  .request-status-result {
+    padding: 16px;
+  }
+}

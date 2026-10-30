@@ -1,0 +1,14 @@
+
+/* ROOM LIST */
+
+.room-list {
+  width: 100%;
+}
+
+.room-list .ant-col {
+  display: flex;
+}
+
+.room-list .room-card {
+  width: 100%;
+}

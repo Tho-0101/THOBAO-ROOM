@@ -1,0 +1,241 @@
+
+/* TENANT NOTIFICATIONS */
+
+.tenant-notifications-page {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.tenant-notifications-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.tenant-notifications-heading h2 {
+  margin-bottom: 10px;
+  color: #181a1d;
+  font-size: 28px;
+}
+
+.tenant-notifications-heading h2 .anticon {
+  margin-right: 8px;
+  color: #b58b4e;
+}
+
+.tenant-notifications-heading p {
+  max-width: 680px;
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.tenant-notification-bell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #e9dcc6;
+  border-radius: 12px;
+  background: #fcf7ed;
+  color: #ac8548;
+  font-size: 23px;
+}
+
+/* TOOLBAR */
+
+.tenant-notification-toolbar {
+  margin-bottom: 24px;
+  border-radius: 12px;
+}
+
+.tenant-notification-toolbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.tenant-notification-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tenant-notification-actions .ant-btn {
+  border-radius: 8px;
+}
+
+/* LIST */
+
+.tenant-notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tenant-notification-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.tenant-notification-item.unread {
+  border-color: #e4d0aa;
+  background: #fffdfa;
+  box-shadow: 0 4px 16px rgba(171, 131, 65, 0.06);
+}
+
+.tenant-notification-item .ant-card-body {
+  padding: 22px 24px;
+}
+
+/* NOTIFICATION HEADER */
+
+.tenant-notification-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.tenant-notification-item-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+}
+
+.tenant-notification-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #f5eddf;
+  color: #ac8548;
+  font-size: 19px;
+}
+
+.tenant-notification-item-title h3 {
+  margin: 0 0 7px;
+  color: #202124;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.tenant-notification-date {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.tenant-notification-item-top .ant-tag {
+  flex-shrink: 0;
+  margin: 0;
+  border-radius: 6px;
+}
+
+/* CONTENT */
+
+.tenant-notification-content {
+  margin: 18px 0;
+  padding-left: 54px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* ACTIONS */
+
+.tenant-notification-item-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f3;
+}
+
+.tenant-notification-item-actions .ant-btn {
+  border-radius: 7px;
+}
+
+.tenant-notification-open.ant-btn {
+  color: #a67c3d;
+  font-weight: 600;
+}
+
+.tenant-notification-open.ant-btn:hover {
+  color: #d4b57b !important;
+}
+
+/* STATES */
+
+.tenant-notification-empty {
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.tenant-notification-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .tenant-notifications-heading {
+    align-items: flex-start;
+  }
+
+  .tenant-notifications-heading h2 {
+    font-size: 23px;
+  }
+
+  .tenant-notification-toolbar-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tenant-notification-actions {
+    justify-content: flex-start;
+  }
+
+  .tenant-notification-item .ant-card-body {
+    padding: 18px;
+  }
+
+  .tenant-notification-content {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .tenant-notification-item-top {
+    flex-direction: column;
+  }
+
+  .tenant-notification-item-top .ant-tag {
+    align-self: flex-start;
+  }
+
+  .tenant-notification-item-actions {
+    justify-content: flex-start;
+  }
+}

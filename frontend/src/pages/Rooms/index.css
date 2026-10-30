@@ -1,0 +1,37 @@
+
+/* ROOMS PAGE */
+
+.rooms-page {
+  width: 100%;
+}
+
+.rooms-page .page-heading {
+  margin-bottom: 24px;
+}
+
+.rooms-page .page-heading h2 {
+  margin-bottom: 8px;
+}
+
+.rooms-page .room-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rooms-page .loading-box {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .rooms-page .room-toolbar {
+    flex-wrap: wrap;
+  }
+}

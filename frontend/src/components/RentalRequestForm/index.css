@@ -1,0 +1,51 @@
+
+/* RENTAL REQUEST */
+
+.rental-request {
+  margin-top: 24px;
+}
+
+.rental-request-button {
+  height: 48px;
+  min-width: 230px;
+  margin-top: 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* REQUEST MODAL */
+
+.rental-request-modal .ant-modal-content {
+  border-radius: 14px;
+}
+
+.rental-request-description {
+  margin: 12px 0 22px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.rental-request-modal .ant-form-item {
+  margin-bottom: 18px;
+}
+
+.rental-request-submit {
+  margin-top: 24px;
+  margin-bottom: 0 !important;
+}
+
+.rental-request-submit .ant-btn {
+  height: 46px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+  .rental-request-button {
+    width: 100%;
+  }
+}

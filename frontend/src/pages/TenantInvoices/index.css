@@ -1,0 +1,391 @@
+
+/* TENANT INVOICES */
+
+.tenant-invoices-page {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tenant-invoices-heading {
+  margin-bottom: 28px;
+}
+
+.tenant-invoices-heading h2 {
+  margin-bottom: 10px;
+  color: #181a1d;
+  font-size: 28px;
+}
+
+.tenant-invoices-heading h2 .anticon {
+  margin-right: 8px;
+  color: #ba914e;
+}
+
+.tenant-invoices-heading p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tenant-invoices-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.tenant-invoices-error {
+  margin-bottom: 20px;
+}
+
+/* INVOICE SELECT */
+
+.tenant-invoice-picker {
+  margin-bottom: 24px;
+  border-radius: 12px;
+}
+
+.tenant-invoice-picker-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.tenant-invoice-picker h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.tenant-invoice-picker p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.tenant-invoice-select {
+  width: 280px;
+}
+
+/* INVOICE CARD */
+
+.tenant-invoice-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.tenant-invoice-card .ant-card-body {
+  padding: 32px;
+}
+
+/* INVOICE HEADER */
+
+.tenant-invoice-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e8ebef;
+}
+
+.tenant-invoice-label {
+  color: #ac8548;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.tenant-invoice-top h2 {
+  margin: 10px 0;
+  color: #181a1d;
+  font-size: 24px;
+}
+
+.tenant-invoice-top p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.tenant-invoice-status {
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* TENANT INFORMATION */
+
+.tenant-invoice-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 28px;
+  padding: 22px;
+  border: 1px solid #edf0f3;
+  border-radius: 10px;
+  background: #fafbfc;
+}
+
+.tenant-invoice-info-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tenant-invoice-info-grid span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.tenant-invoice-info-grid strong {
+  color: #202124;
+  font-size: 15px;
+}
+
+/* INVOICE DETAILS */
+
+.tenant-invoice-details {
+  margin-top: 32px;
+}
+
+.tenant-invoice-details h3 {
+  margin-bottom: 20px;
+  color: #202124;
+  font-size: 19px;
+}
+
+.tenant-invoice-fee-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.tenant-invoice-fee-row span {
+  color: #475569;
+  font-size: 15px;
+}
+
+.tenant-invoice-fee-row strong {
+  color: #202124;
+  font-size: 15px;
+}
+
+/* INVOICE TOTAL */
+
+.tenant-invoice-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 26px;
+  padding: 22px;
+  border: 1px solid #e9ddc8;
+  border-radius: 10px;
+  background: #fcf7ed;
+}
+
+.tenant-invoice-total span {
+  color: #55442c;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.tenant-invoice-total strong {
+  color: #9d712f;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* PAYMENT SECTION */
+
+.invoice-payment-box {
+  margin-top: 32px;
+  padding: 26px;
+  border: 1px solid #e6e0d6;
+  border-radius: 12px;
+  background: #fffdf9;
+}
+
+.invoice-payment-box h3 {
+  margin: 0 0 24px;
+  color: #202124;
+  font-size: 20px;
+}
+
+.invoice-payment-box h3 .anticon {
+  margin-right: 7px;
+  color: #a78042;
+}
+
+.invoice-payment-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  align-items: start;
+  gap: 28px;
+}
+
+.invoice-payment-info {
+  min-width: 0;
+}
+
+.invoice-payment-info p {
+  margin: 0 0 15px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.invoice-payment-info strong {
+  margin-right: 6px;
+  color: #202124;
+}
+
+/* TRANSFER CONTENT */
+
+.invoice-transfer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 16px 18px;
+  border: 1px dashed #d2b47d;
+  border-radius: 9px;
+  background: #f8f0e1;
+}
+
+.invoice-transfer-content span {
+  color: #75582c;
+  font-size: 13px;
+}
+
+.invoice-transfer-content strong {
+  color: #80551e;
+  font-size: 19px;
+  letter-spacing: 0.5px;
+}
+
+.invoice-payment-note {
+  margin-top: 16px !important;
+  color: #64748b;
+  font-size: 13px !important;
+}
+
+/* PAYMENT QR */
+
+.invoice-payment-qr {
+  padding: 18px;
+  border: 1px solid #ece7df;
+  border-radius: 12px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.invoice-payment-qr img {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin: 0 auto 12px;
+  border-radius: 8px;
+}
+
+.invoice-payment-qr p {
+  margin: 0 0 10px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.invoice-payment-qr a {
+  color: #a57c3c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.invoice-payment-qr a:hover {
+  color: #d4b57b;
+}
+
+.invoice-qr-fallback {
+  display: block;
+  margin-bottom: 16px;
+  color: #94a3b8;
+  font-size: 80px;
+}
+
+/* PAYMENT NOTICE */
+
+.tenant-invoice-paid {
+  margin-top: 30px;
+}
+
+.tenant-invoice-notice {
+  margin-top: 28px;
+}
+
+.tenant-invoice-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 28px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .tenant-invoices-heading h2 {
+    font-size: 23px;
+  }
+
+  .tenant-invoice-card .ant-card-body {
+    padding: 18px;
+  }
+
+  .tenant-invoice-picker-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tenant-invoice-select {
+    width: 100%;
+  }
+
+  .tenant-invoice-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tenant-invoice-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .tenant-invoice-total {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tenant-invoice-total strong {
+    font-size: 25px;
+  }
+
+  .invoice-payment-box {
+    padding: 18px;
+  }
+
+  .invoice-payment-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .invoice-payment-qr img {
+    max-width: 230px;
+  }
+}

@@ -1,0 +1,366 @@
+
+/* TENANT REPAIRS */
+
+.tenant-repairs-page {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.tenant-repairs-heading {
+  margin-bottom: 28px;
+}
+
+.tenant-repairs-heading h2 {
+  margin-bottom: 10px;
+  color: #181a1d;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.tenant-repairs-heading h2 .anticon {
+  margin-right: 8px;
+  color: #ba914e;
+}
+
+.tenant-repairs-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.tenant-repairs-error {
+  margin-bottom: 22px;
+}
+
+/* REPAIR CARDS */
+
+.tenant-repair-form-card,
+.tenant-repair-history-card {
+  height: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.tenant-repair-form-card .ant-card-body,
+.tenant-repair-history-card .ant-card-body {
+  padding: 26px;
+}
+
+.tenant-repair-form-card h3,
+.tenant-repair-history-card h3 {
+  margin: 0 0 8px;
+  color: #202124;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.tenant-repair-form-desc,
+.tenant-repair-history-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* CURRENT ROOM */
+
+.tenant-repair-room {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 24px 0;
+  padding: 15px 16px;
+  border: 1px solid #eadfcb;
+  border-radius: 10px;
+  background: #fcf7ed;
+  color: #74552b;
+  font-size: 14px;
+}
+
+.tenant-repair-room .anticon {
+  color: #ae8548;
+  font-size: 19px;
+}
+
+.tenant-repair-room strong {
+  color: #65461d;
+  font-weight: 700;
+}
+
+.tenant-repair-no-room {
+  margin: 24px 0;
+}
+
+/* REPAIR FORM */
+
+.tenant-repair-form {
+  margin-top: 22px;
+}
+
+.tenant-repair-form .ant-form-item-label label {
+  color: #30343a;
+  font-weight: 600;
+}
+
+.tenant-repair-form .ant-input,
+.tenant-repair-form .ant-select-selector {
+  border-radius: 8px;
+}
+
+.tenant-repair-form textarea {
+  resize: vertical;
+}
+
+.tenant-repair-submit.ant-btn {
+  height: 46px;
+  margin-top: 15px;
+  border-color: #d4b57b;
+  border-radius: 9px;
+  background: #d4b57b;
+  color: #151719;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.tenant-repair-submit.ant-btn:hover {
+  border-color: #ebcb91 !important;
+  background: #ebcb91 !important;
+  color: #151719 !important;
+}
+
+.tenant-repair-form-note {
+  margin-top: 28px;
+}
+
+.tenant-repair-form-note .ant-alert-description {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* REPAIR HISTORY */
+
+.tenant-repair-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.tenant-repair-history-header .ant-btn {
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.tenant-repair-empty {
+  padding: 45px 0;
+}
+
+.tenant-repair-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+}
+
+/* REPAIR LIST */
+
+.tenant-repair-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.tenant-repair-record {
+  padding: 20px;
+  border: 1px solid #e6e8eb;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.tenant-repair-record:hover {
+  border-color: #d4b57b;
+}
+
+/* REPAIR RECORD HEADER */
+
+.tenant-repair-record-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.tenant-repair-record-top h4 {
+  margin: 8px 0 0;
+  color: #202124;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.tenant-repair-record-top .ant-tag {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.tenant-repair-id {
+  color: #a47b3d;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* REPAIR META */
+
+.tenant-repair-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.tenant-repair-meta span {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #f5f7fb;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* REPAIR DESCRIPTION */
+
+.tenant-repair-description {
+  margin: 16px 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* REPAIR DATES */
+
+.tenant-repair-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 13px;
+  border-top: 1px solid #edf0f3;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* ADMIN RESPONSE */
+
+.tenant-repair-admin-note {
+  margin-top: 16px;
+  padding: 15px;
+  border-left: 3px solid #d4b57b;
+  border-radius: 6px;
+  background: #fcf8ef;
+}
+
+.tenant-repair-admin-note strong {
+  color: #916b30;
+  font-size: 13px;
+}
+
+.tenant-repair-admin-note p {
+  margin: 9px 0 0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+/* REPAIR IMAGE UPLOAD */
+
+.tenant-repair-upload .ant-upload-wrapper,
+.tenant-repair-upload .ant-upload-select {
+  width: 100%;
+}
+
+.tenant-repair-upload .ant-upload.ant-upload-select-picture-card {
+  width: 100%;
+  height: auto;
+  min-height: 132px;
+  margin: 0;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.tenant-repair-upload-trigger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 10px;
+  color: #64748b;
+}
+
+.tenant-repair-upload-hint {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* REPAIR IMAGE IN HISTORY */
+
+.tenant-repair-record-image {
+  margin-top: 14px;
+}
+
+.tenant-repair-record-image .ant-image,
+.tenant-repair-record-image img {
+  display: block;
+  width: 100%;
+}
+
+.tenant-repair-record-image .ant-image-img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border: 1px solid #edf0f3;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .tenant-repairs-heading h2 {
+    font-size: 23px;
+  }
+
+  .tenant-repair-form-card .ant-card-body,
+  .tenant-repair-history-card .ant-card-body {
+    padding: 18px;
+  }
+
+  .tenant-repair-history-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tenant-repair-record {
+    padding: 16px;
+  }
+
+  .tenant-repair-record-top {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tenant-repair-record-top .ant-tag {
+    align-self: flex-start;
+  }
+}

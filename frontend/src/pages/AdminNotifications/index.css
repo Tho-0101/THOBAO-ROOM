@@ -1,0 +1,73 @@
+.admin-notifications-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-notifications-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-noti-stat-card,
+.admin-notifications-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-notifications-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-noti-filter-select {
+  width: 195px;
+}
+
+.admin-noti-filter-search {
+  flex: 1;
+  min-width: 220px;
+  max-width: 360px;
+}
+
+.admin-noti-meta {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.admin-noti-snippet {
+  font-size: 13px;
+  color: #475569;
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.admin-noti-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.admin-noti-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-noti-full-content {
+  white-space: pre-line;
+  margin-bottom: 0 !important;
+}

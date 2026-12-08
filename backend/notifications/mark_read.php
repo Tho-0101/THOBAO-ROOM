@@ -1,4 +1,3 @@
-
 <?php
 
 /* MARK NOTIFICATION READ */

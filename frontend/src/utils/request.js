@@ -2,7 +2,9 @@
 import axios from "axios";
 
 const request = axios.create({
-  baseURL: "http://localhost/qlphongtro_thobao/backend",
+  baseURL:
+    import.meta.env.VITE_API_BASE_URL ||
+    "http://localhost/qlphongtro_thobao/backend",
   timeout: 10000,
 });
 

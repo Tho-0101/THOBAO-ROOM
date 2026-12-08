@@ -20,6 +20,18 @@ import TenantInvoices from "../pages/TenantInvoices";
 import TenantRepairs from "../pages/TenantRepairs";
 import TenantNotifications from "../pages/TenantNotifications";
 import TenantProfile from "../pages/TenantProfile";
+import AdminPrivateRoutes from "../components/AdminPrivateRoutes";
+import AdminLayout from "../components/Layout/AdminLayout";
+import AdminLogin from "../pages/AdminLogin";
+import AdminDashboard from "../pages/AdminDashboard";
+import AdminRooms from "../pages/AdminRooms";
+import AdminRentalRequests from "../pages/AdminRentalRequests";
+import AdminTenants from "../pages/AdminTenants";
+import AdminContracts from "../pages/AdminContracts";
+import AdminInvoices from "../pages/AdminInvoices";
+import AdminRepairs from "../pages/AdminRepairs";
+import AdminNotifications from "../pages/AdminNotifications";
+import AdminPasswordResets from "../pages/AdminPasswordResets";
 
 
 function Router() {
@@ -81,6 +93,46 @@ function Router() {
               element={<TenantProfile />}
             />
 
+        </Route>
+
+        <Route path="/admin/login" element={<AdminLogin />} />
+
+        <Route element={<AdminPrivateRoutes />}>
+          <Route path="/admin" element={<AdminLayout />}>
+            <Route index element={<AdminDashboard />} />
+            <Route
+              path="rooms"
+              element={<AdminRooms />}
+            />
+            <Route
+              path="rental-requests"
+              element={<AdminRentalRequests />}
+            />
+            <Route
+              path="tenants"
+              element={<AdminTenants />}
+            />
+            <Route
+              path="contracts"
+              element={<AdminContracts />}
+            />
+            <Route
+              path="invoices"
+              element={<AdminInvoices />}
+            />
+            <Route
+              path="repairs"
+              element={<AdminRepairs />}
+            />
+            <Route
+              path="notifications"
+              element={<AdminNotifications />}
+            />
+            <Route
+              path="password-resets"
+              element={<AdminPasswordResets />}
+            />
+          </Route>
         </Route>
 
         <Route

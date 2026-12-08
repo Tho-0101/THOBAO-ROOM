@@ -1,4 +1,3 @@
-
 <?php
 
 /* MY INVOICES API */

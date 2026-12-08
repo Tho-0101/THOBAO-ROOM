@@ -539,6 +539,16 @@ function TenantRepairs() {
                           <p>{item.admin_note}</p>
                         </div>
                       )}
+
+                      {item.resolved_image_url && (
+                        <div className="tenant-repair-record-image">
+                          <strong>Ảnh sau khi sửa chữa</strong>
+                          <Image
+                            src={item.resolved_image_url}
+                            alt={`Ảnh sau sửa chữa ${item.title}`}
+                          />
+                        </div>
+                      )}
                     </div>
                   );
                 })}

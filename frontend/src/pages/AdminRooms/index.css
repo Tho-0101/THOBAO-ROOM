@@ -1,0 +1,135 @@
+.admin-rooms-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-rooms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-rooms-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-stat-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-rooms-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-rooms-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-filter-select {
+  width: 180px;
+}
+
+.admin-filter-search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+}
+
+.admin-room-thumb {
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.admin-room-thumb-empty {
+  width: 64px;
+  height: 48px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #94a3b8;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-room-code {
+  font-size: 15px;
+}
+
+.admin-room-sub {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.admin-room-tenant {
+  font-size: 12px;
+  color: #2563eb;
+  margin-top: 2px;
+}
+
+.admin-full-width {
+  width: 100%;
+}
+
+.admin-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.admin-room-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-upload-card {
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.admin-upload-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-no-margin {
+  margin-bottom: 0 !important;
+}
+
+.admin-gallery-grid {
+  margin-top: 4px;
+}
+
+.admin-gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.admin-gallery-img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.admin-gallery-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-gallery-empty {
+  padding: 24px 0;
+  text-align: center;
+  color: #64748b;
+}

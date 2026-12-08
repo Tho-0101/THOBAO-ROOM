@@ -1,4 +1,3 @@
-
 <?php
 
 /* CREATE PASSWORD RESET REQUEST */

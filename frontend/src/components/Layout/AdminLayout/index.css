@@ -1,0 +1,153 @@
+.admin-layout.ant-layout {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.admin-sider.ant-layout-sider {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  flex-shrink: 0;
+  background: #151719;
+  border-right: 1px solid #2a2d32;
+}
+
+.admin-brand {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border-bottom: 1px solid #2a2d32;
+}
+
+.admin-brand-link {
+  color: #d4b57b;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.admin-brand-link:hover {
+  color: #f0d39e;
+}
+
+.admin-menu.ant-menu-dark {
+  background: #151719;
+  padding: 12px 8px;
+}
+
+.admin-menu.ant-menu-dark .ant-menu-item-selected {
+  background-color: #ae8748;
+  color: #ffffff;
+}
+
+.admin-menu-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.admin-bell-icon {
+  font-size: 18px;
+  color: #243047;
+}
+
+.admin-bell-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 240px;
+}
+
+.admin-main.ant-layout {
+  background: #f5f7fb;
+  min-width: 0;
+}
+
+.admin-header.ant-layout-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 68px;
+  padding: 0 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  line-height: normal;
+}
+
+.admin-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.admin-collapse-btn {
+  font-size: 18px;
+}
+
+.admin-header-title {
+  color: #243047;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.admin-public-link {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-public-link:hover {
+  color: #ae8748;
+}
+
+.admin-user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-user-name {
+  font-weight: 600;
+  color: #181a1d;
+}
+
+.admin-content.ant-layout-content {
+  padding: 24px;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-header.ant-layout-header {
+    padding: 0 12px;
+  }
+
+  .admin-header-title,
+  .admin-user-name {
+    display: none;
+  }
+
+  .admin-content.ant-layout-content {
+    padding: 16px;
+  }
+}

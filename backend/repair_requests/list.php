@@ -95,6 +95,14 @@ try {
 
     /* REPAIR HISTORY */
 
+    $hasResolvedImageCol = (bool)$conn->query(
+        "SHOW COLUMNS FROM repair_requests LIKE 'resolved_image_path'"
+    )->fetch();
+
+    $resolvedSelect = $hasResolvedImageCol
+        ? "rr.resolved_image_path,"
+        : "NULL AS resolved_image_path,";
+
     $repairSql = "
         SELECT
             rr.repair_id,
@@ -102,6 +110,7 @@ try {
             rr.title,
             rr.description,
             rr.image_path,
+            {$resolvedSelect}
             rr.status,
             rr.admin_note,
             rr.created_at,
@@ -142,6 +151,10 @@ try {
             "image_path" => $item["image_path"],
             "image_url" => !empty($item["image_path"])
                 ? $baseUrl . "/backend/" . ltrim($item["image_path"], "/")
+                : null,
+            "resolved_image_path" => $item["resolved_image_path"],
+            "resolved_image_url" => !empty($item["resolved_image_path"])
+                ? $baseUrl . "/backend/" . ltrim($item["resolved_image_path"], "/")
                 : null,
             "status" => $item["status"],
             "admin_note" => $item["admin_note"],

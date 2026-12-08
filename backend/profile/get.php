@@ -1,4 +1,3 @@
-
 <?php
 
 /* GET TENANT PROFILE */

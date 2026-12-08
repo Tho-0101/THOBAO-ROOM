@@ -1,0 +1,97 @@
+.admin-invoices-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-invoices-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-invoices-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-invoice-stat-card,
+.admin-invoices-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-invoices-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-invoice-filter-select {
+  width: 180px;
+}
+
+.admin-invoice-filter-month {
+  width: 170px;
+}
+
+.admin-invoice-filter-search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+}
+
+.admin-invoice-meta {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.admin-invoice-amount {
+  color: #181a1d;
+}
+
+.admin-full-width {
+  width: 100%;
+}
+
+.admin-invoice-preview-card {
+  background: #f8fafc;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.admin-invoice-preview-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+.admin-invoice-divider {
+  margin: 10px 0 !important;
+}
+
+.admin-invoice-preview-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ae8748;
+}
+
+.admin-invoice-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.admin-invoice-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}

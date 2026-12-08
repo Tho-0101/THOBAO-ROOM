@@ -1,0 +1,56 @@
+.admin-resets-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-resets-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-resets-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-reset-stat-card,
+.admin-resets-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-resets-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-reset-filter-select {
+  width: 190px;
+}
+
+.admin-reset-filter-search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 400px;
+}
+
+.admin-reset-meta {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.admin-reset-result-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-reset-temp-pwd {
+  font-size: 18px;
+}

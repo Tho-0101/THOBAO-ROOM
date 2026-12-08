@@ -1,0 +1,82 @@
+.admin-requests-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-requests-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-requests-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-req-stat-card,
+.admin-requests-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-requests-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-req-filter-select {
+  width: 190px;
+}
+
+.admin-req-filter-search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+}
+
+.admin-req-customer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.admin-req-meta {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.admin-req-room-tag {
+  margin-top: 4px;
+}
+
+.admin-req-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.admin-req-admin-note {
+  color: #1d4ed8;
+  background: #eff6ff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.admin-req-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-req-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

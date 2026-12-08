@@ -1,0 +1,89 @@
+.admin-repairs-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-repairs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-repairs-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-repair-stat-card,
+.admin-repairs-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-repairs-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-repair-filter-select {
+  width: 190px;
+}
+
+.admin-repair-filter-search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 400px;
+}
+
+.admin-repair-meta {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.admin-repair-desc {
+  font-size: 13px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.admin-repair-admin-note {
+  margin-top: 6px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+}
+
+.admin-repair-thumb {
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.admin-repair-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-repair-modal-img {
+  max-height: 200px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.admin-repair-divider {
+  margin: 4px 0 !important;
+}
+
+.admin-repair-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

@@ -1,4 +1,3 @@
-
 <?php
 
 /* PASSWORD RESET CSRF TOKEN */

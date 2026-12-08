@@ -1,0 +1,81 @@
+.admin-dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-welcome-card,
+.admin-kpi-card,
+.admin-section-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-welcome-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-welcome-title {
+  margin-bottom: 4px !important;
+}
+
+.admin-dashboard-loading {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-kpi-card {
+  height: 100%;
+}
+
+.admin-kpi-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.admin-kpi-sub {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.admin-section-card {
+  height: 100%;
+}
+
+.admin-rev-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.admin-quick-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-quick-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.admin-quick-date {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}

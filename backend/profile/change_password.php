@@ -1,4 +1,3 @@
-
 <?php
 
 /* CHANGE TENANT PASSWORD */

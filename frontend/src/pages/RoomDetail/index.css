@@ -198,3 +198,20 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ROOM IMAGE PREVIEW */
+
+.ant-image-preview-img {
+  width: min(90vw, 1100px) !important;
+  height: 80vh !important;
+  object-fit: contain;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .ant-image-preview-img {
+    width: 95vw !important;
+    height: 75vh !important;
+  }
+}
